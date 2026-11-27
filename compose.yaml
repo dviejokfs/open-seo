@@ -13,6 +13,7 @@ services:
       - CLOUDFLARE_INCLUDE_PROCESS_ENV=true
       - PORT=3001
       - ALLOWED_HOST
+      - __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS
       - AUTH_MODE=local_noauth
       - OPENSEO_TELEMETRY_DISABLED
       - DO_NOT_TRACK
